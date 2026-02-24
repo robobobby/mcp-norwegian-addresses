@@ -1,0 +1,20 @@
+{
+  "name": "mcp-norwegian-addresses",
+  "version": "0.1.0",
+  "description": "MCP server for Norwegian address lookups via Kartverket (Geonorge Adresser API)",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "mcp-norwegian-addresses": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": ["mcp", "norway", "addresses", "kartverket", "geonorge", "nordic", "geocoding"],
+  "author": "robobobby",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.5.0",
+    "zod": "^3.24.2"
+  }
+}
